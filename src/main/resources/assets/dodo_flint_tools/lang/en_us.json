@@ -3,6 +3,20 @@
   "block.dodo_flint_tools.example_block": "Example Block",
   "item.dodo_flint_tools.example_item": "Example Item",
 
+  "item.dodo_flint_tools.flint_axe": "Flint Axe",
+  "item.dodo_flint_tools.flint_hoe": "Flint Hoe",
+  "item.dodo_flint_tools.flint_pickaxe": "Flint Pickaxe",
+  "item.dodo_flint_tools.flint_shovel": "Flint Shovel",
+  "item.dodo_flint_tools.flint_sword": "Flint Sword",
+  "item.dodo_flint_tools.copper_axe": "Copper Axe",
+  "item.dodo_flint_tools.copper_hoe": "Copper Hoe",
+  "item.dodo_flint_tools.copper_pickaxe": "Copper Pickaxe",
+  "item.dodo_flint_tools.copper_shovel": "Copper Shovel",
+  "item.dodo_flint_tools.copper_sword": "Copper Sword",
+
+  "creativetab.dodo_flint_tools.flint_tools" : "Flint Tools",
+  "creativetab.dodo_flint_tools.copper_tools" : "Copper Tools",
+
   "dodo_flint_tools.configuration.title": "DodoBoyo's Flint Tools Configs",
   "dodo_flint_tools.configuration.section.dodo_flint_tools.common.toml": "DodoBoyo's Flint Tools Configs",
   "dodo_flint_tools.configuration.section.dodo_flint_tools.common.toml.title": "DodoBoyo's Flint Tools Configs",
