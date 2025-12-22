@@ -1,0 +1,13 @@
+{
+  "itemGroup.dodo_flint_tools": "Example Mod Tab",
+  "block.dodo_flint_tools.example_block": "Example Block",
+  "item.dodo_flint_tools.example_item": "Example Item",
+
+  "dodo_flint_tools.configuration.title": "DodoBoyo's Flint Tools Configs",
+  "dodo_flint_tools.configuration.section.dodo_flint_tools.common.toml": "DodoBoyo's Flint Tools Configs",
+  "dodo_flint_tools.configuration.section.dodo_flint_tools.common.toml.title": "DodoBoyo's Flint Tools Configs",
+  "dodo_flint_tools.configuration.items": "Item List",
+  "dodo_flint_tools.configuration.logDirtBlock": "Log Dirt Block",
+  "dodo_flint_tools.configuration.magicNumberIntroduction": "Magic Number Text",
+  "dodo_flint_tools.configuration.magicNumber": "Magic Number"
+}
