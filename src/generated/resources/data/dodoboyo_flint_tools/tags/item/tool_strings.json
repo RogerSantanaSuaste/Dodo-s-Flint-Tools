@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft:string",
+    {
+      "id": "farmersdelight:canvas",
+      "required": false
+    }
+  ]
+}

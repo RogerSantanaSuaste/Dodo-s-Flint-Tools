@@ -1,0 +1,4 @@
+// 1.21	2025-12-23T12:58:04.7932774	Tags for minecraft:item mod id dodoboyo_flint_tools
+39c47a5bc31bb6b036373e7827a675a7312e33e7 data/dodoboyo_flint_tools/tags/item/tool_strings.json
+f125dbca881e909b81066ca413d3bcac0bf48d83 data/minecraft/tags/item/axes.json
+b0bc262714df7197a82a68f640b30558851ce870 data/minecraft/tags/item/pickaxes.json

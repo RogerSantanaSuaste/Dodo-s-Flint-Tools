@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "c": {
+      "tag": "dodoboyo_flint_tools:tool_strings"
+    },
+    "f": {
+      "item": "minecraft:flint"
+    },
+    "s": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "fc",
+    "sf"
+  ],
+  "result": {
+    "count": 1,
+    "id": "dodoboyo_flint_tools:flint_pickaxe"
+  }
+}
